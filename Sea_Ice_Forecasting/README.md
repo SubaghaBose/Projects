@@ -1,12 +1,12 @@
-# Arctic Sea Ice Extent Forecasting (1979–2021)
+# Arctic Sea Ice Extent Forecasting
 
-An end-to-end time-series exploratory data analysis and machine learning forecasting project predicting next-month Arctic Sea Ice Extent (SIE) using meteorological, oceanic, and lagged ice variables with a **Gradient Boosting Regressor (`GradientBoostingRegressor`)**.
+An end-to-end time-series exploratory data analysis and machine learning forecasting project predicting next-month Arctic Sea Ice Extent (SIE) using meteorological, oceanic, and lagged ice variables with a **Gradient Boosting Regressor**.
 
 \---
 
 ## Project Overview
 
-Arctic sea ice plays a critical role in regulating polar and global climate systems. Using monthly Arctic domain-mean environmental observations spanning **January 1979 to August 2021** (`512` monthly records across `11` variables), this project:
+Arctic sea ice plays a critical role in regulating polar and global climate systems. Using monthly Arctic domain-mean environmental observations spanning **January 1979 to August 2021** (`512` monthly records across `11` variables),i.e. 512 rows and 11 columns, this project:
 
 1. Audits and cleans the multivariate climate dataset for chronological continuity and completeness.
 2. Investigates multi-decade trends, seasonal cycles, and unusual monthly melt anomalies using deseasonalized z-scores and climate visualizations.
